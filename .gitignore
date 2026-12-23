@@ -1,0 +1,21 @@
+# Nada del juego / nothing from the game
+juego/
+xenia/*
+!xenia/patches/
+!xenia/patches-continue/
+copias/
+*.xex
+*.iso
+*.bin
+*.gameSave*
+clave-xex.txt
+__pycache__/
+pc/assets/
+pc/generated/
+pc/out/
+pc/usuario/
+pc/jugador/
+pc/logs/
+rexglue/
+compilador/
+*.log

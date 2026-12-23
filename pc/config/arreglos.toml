@@ -1,0 +1,26 @@
+# Rutinas propias de la fase 3 (herramientas/parches.py), metidas en el hueco 826240E0-826284BC.
+# share_registers: leen registros de quien las llama.
+[functions]
+0x826240E0 = { end = 0x826241FC, name = "arreglo_recompensas", share_registers = true }
+0x82624200 = { end = 0x8262422C, name = "arreglo_respuestas", share_registers = true }
+0x82624230 = { end = 0x826242CC, name = "arreglo_lugares", share_registers = true }
+0x826242D0 = { end = 0x8262439C, name = "arreglo_habilidades", share_registers = true }
+0x834756C0 = { size = 4, share_registers = true }
+0x834756C4 = { size = 0x24, name = "arreglo_exito", share_registers = true }
+0x826244E0 = { end = 0x82624600, name = "arreglo_compra", share_registers = true }
+0x82624600 = { end = 0x826246C0, name = "arreglo_primer_coche", share_registers = true }
+0x826246C0 = { end = 0x82624774, name = "arreglo_fabrica_coche", share_registers = true }
+0x82624774 = { end = 0x82624838, name = "arreglo_precio", share_registers = true }
+0x82624838 = { end = 0x826249DC, name = "arreglo_kit", share_registers = true }
+0x82624CE0 = { end = 0x82624DA4, name = "arreglo_tipo_kit", share_registers = true }
+
+# Restos de la funcion original que ocupaba el hueco: nadie los llama.
+[[invalid_instructions]]
+data = 0x8262439C
+size = 0x144
+[[invalid_instructions]]
+data = 0x826249DC
+size = 0x304
+[[invalid_instructions]]
+data = 0x82624DA4
+size = 0x3718
