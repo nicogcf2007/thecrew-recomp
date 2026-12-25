@@ -21,6 +21,10 @@ Speed depends on your graphics card. On the only PC we have, a laptop with integ
 8-11 FPS with the GPU at ~98 %. The translated code is not the limit there: with drawing turned off
 (`--gpu.driver=null`) the same scene stays at the game's 30 FPS cap. **We have not tried it with a dedicated GPU.**
 
+The patches also touch two things that are not about the servers' answers: the interior camera no longer shakes, and the Uplay entry
+of the player panel does nothing instead of starting another program. The second one is new and has only been seen in the PC build of the
+[Switch port](https://github.com/nicogcf2007/thecrew-nx), not in this one.
+
 Known problems: fine lines on the car body (they are also in Xenia); one report of textures reloading for a second with
 the nitro, not reproduced.
 
